@@ -7,3 +7,5 @@
 
 .DS_Store
 .tmp.sh
+config.bat
+node_modules
